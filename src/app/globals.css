@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+/* ===============================
+   🎨 DESIGN TOKENS (FOREST PREMIUM)
+   =============================== */
+
+:root {
+  /* Brand Colors */
+  --color-primary: #114643;
+  --color-primary-dark: #15282F;
+  --color-secondary: #475D2E;
+  --color-accent: #068176;
+  --color-muted: #697431;
+  --color-light: #A2B568;
+
+  /* UI Colors */
+  --color-bg: #F4F6F3;
+  --color-text: #15282F;
+
+  /* Font */
+  --font-sans: var(--font-playfair);
+}
+
+/* Apply base styles */
+body {
+  font-family: var(--font-playfair);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+/* Smooth transitions */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 76px;
+}
+
+html, body {
+  overflow-x: hidden;
+}
